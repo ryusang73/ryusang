@@ -158,7 +158,7 @@ h1,.band,.score .big,.rec,.nums b{font-weight:900}
   <div class="card">
     <h2>내 연습 습관</h2>
     <div class="areas" id="areas"></div>
-    <p class="note" style="margin-top:14px">직접 말하는 모습을 본 평가가 아니라, 답해 주신 연습 습관으로 본 결과입니다. 실제 말하는 모습은 입과 역량 평가(영상)에서 봅니다.</p>
+    <p class="note" style="margin-top:14px">직접 말하는 모습을 본 평가가 아니라, 답해 주신 연습 습관으로 본 결과입니다. 실제 말하는 모습은 원장 1:1 15분 점검에서 봅니다.</p>
   </div>
   <div class="card">
     <h2>먼저 채울 곳</h2>
@@ -238,7 +238,7 @@ function finish(){
   let rec,why;
   if(who==='junior'){rec='SHOW CLASS (전문가 과정)';why='현직 1~5년 차를 위한 과정입니다. 회사 방송 대신 재연 영상으로 수업하고, 수강 사실은 기본으로 비공개입니다.'}
   else{rec='정규반';why=who==='owner'?'내 상품으로 「팔리는 말」을 만드는 기본기부터 시작합니다. 상담에서 사장님 상황에 맞춰 안내해 드립니다.':'한 반 4명, 집에서 화상으로 12주. 매 수업 류상 원장이 1:1로 봐 드립니다. 입문을 마치고 더 가고 싶으면 SHOW CLASS로 이어집니다.'}
-  if(when==='later')why+=' 아직 알아보는 중이라면 입과 역량 평가로 지금 위치부터 확인해 보세요.';
+  if(when==='later')why+=' 아직 알아보는 중이라면 원장 1:1 15분 점검으로 지금 위치부터 확인해 보세요.';
   $('rec').textContent=rec;$('recwhy').textContent=why;
   show('result');
   if(window.RT)RT('quiz_done');
